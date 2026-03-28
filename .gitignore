@@ -1,0 +1,14 @@
+# Variáveis de Ambiente (SEGURANÇA)
+.env
+
+# Pastas do Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+
+# Arquivos do Sistema
+.DS_Store
+Thumbs.db
